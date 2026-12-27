@@ -5,7 +5,7 @@
 
 Hey, I’m **Ayoub** 👋 I pair **Java & Spring Boot** APIs with **React** or **Angular** frontends. I also teach JavaScript by building projects with my students.
 
-[📄 CV (FR)](https://mashateayoub.com/api/resume) · [🕹️ Projects](#projects) · [🧱 Activity](#contributions) · [📬 Contact](#contact)
+[📄 CV (FR)](https://mashateayoub.com/api/resume) · [🕹️ Projects](#projects) · [📬 Contact](#contact)
 
 ## Skills & tech stack
 
@@ -94,19 +94,9 @@ Hey, I’m **Ayoub** 👋 I pair **Java & Spring Boot** APIs with **React** or *
 
 | Project | What you can do |
 | :--- | :--- |
-| 🧩 [Structure Lab](https://github.com/mashateayoub/structure-lab) | Edit JavaScript and watch data structures change. |
 | ⌨️ [AJAZZ AK680](https://github.com/mashateayoub/ajazz-ak680-linux) | Tune Rapid Trigger on Linux. Based on [hmkconf](https://github.com/peppapighs/hmkconf). |
 | 🧰 [devctl](https://github.com/mashateayoub/devctl) | Check disk usage and preview a cleanup. |
-| 🌍 [Countries](https://github.com/mashateayoub/Countries) | Explore the REST Countries API with Angular. |
-| ⚛️ [React workshops](https://github.com/mashateayoub/kit-react-PAs) | Build with React and a mock API in six workshops. |
-| 🍃 [MongoDB workshops](https://github.com/mashateayoub/ateliers-mongoose-mongodb) | Practice Mongoose in seven guided workshops. |
 | 🪐 [Portfolio](https://mashateayoub.com/) | See my work and track daily AI usage by tool. |
-
-## Contributions
-
-<a href="https://github.com/mashateayoub?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contribution-blocks-dark.svg"><img src="assets/contribution-blocks-light.svg" width="100%" alt="A snapshot of my public GitHub contributions. Each block represents a day. Taller blocks mean more activity."></picture></a>
-
-[See the current calendar on GitHub](https://github.com/mashateayoub?tab=overview)
 
 ## Contact
 
