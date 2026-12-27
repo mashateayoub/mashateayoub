@@ -3,49 +3,110 @@
   <img src="assets/sky-type-light.svg" width="100%" alt="Benimaru, software engineer in Casablanca. Coral clouds drift through the lettering.">
 </picture>
 
-# Hey, I’m Benimaru 👋
+Hey, I’m **Ayoub** 👋 I pair **Java & Spring Boot** APIs with **React** or **Angular** frontends. I also teach JavaScript by building projects with my students.
 
-I build web applications, tinker with Linux tools, and teach JavaScript and the MERN stack through hands-on workshops. Based in Casablanca, Morocco.
+[📄 CV (FR)](https://mashateayoub.com/api/resume) · [🕹️ Projects](#projects) · [🧱 Activity](#contributions) · [📬 Contact](#contact)
 
-[🛠️ Skills](#skills) · [🕹️ Projects](#projects) · [🧱 Contributions](#contributions) · [⚡ Tech stack](#tech-stack) · [📬 Contact](#contact)
+## Skills & tech stack
 
-## Skills
+**Languages**<br>
+![Java 8 · 11 · 17](assets/stack/openjdk.svg)
+![JavaScript](assets/stack/javascript.svg)
+![TypeScript](assets/stack/typescript.svg)
+![Python](assets/stack/python.svg)
+![Bash](assets/stack/gnubash.svg)
 
-- ☕ **Backend** · REST API design, service architecture, and data modeling.
-- 🎨 **Frontend** · Interfaces built with React, Angular, and TypeScript.
-- 🚢 **Delivery** · Automated testing, CI/CD, and containerized deployments.
-- 🧪 **Teaching** · Exercises for JavaScript, React, and backend development.
+**Backend**<br>
+![Spring](assets/stack/spring.svg)
+![Spring Boot](assets/stack/springboot.svg)
+![Java EE (JEE)](assets/stack/java-ee.svg)
+![Hibernate](assets/stack/hibernate.svg)
+![JSF](assets/stack/jsf.svg)
+![Node.js](assets/stack/nodedotjs.svg)
+![Express.js](assets/stack/express.svg)
+![NestJS](assets/stack/nestjs.svg)
+![Bun](assets/stack/bun.svg)
+![Flask](assets/stack/flask.svg)
+![FastAPI](assets/stack/fastapi.svg)
+
+**Frontend**<br>
+![React](assets/stack/react.svg)
+![Redux Toolkit](assets/stack/redux.svg)
+![Next.js](assets/stack/nextdotjs.svg)
+![Angular 16](assets/stack/angular.svg)
+![HTML](assets/stack/html5.svg)
+![CSS](assets/stack/css.svg)
+![Tailwind CSS](assets/stack/tailwindcss.svg)
+![Bootstrap](assets/stack/bootstrap.svg)
+![PrimeFaces](assets/stack/primefaces.svg)
+![PrimeNG](assets/stack/primeng.svg)
+![shadcn/ui](assets/stack/shadcnui.svg)
+
+**Databases & ORMs**<br>
+![PostgreSQL](assets/stack/postgresql.svg)
+![MySQL](assets/stack/mysql.svg)
+![Microsoft SQL Server (MSSQL)](assets/stack/microsoftsqlserver.svg)
+![MongoDB](assets/stack/mongodb.svg)
+![Mongoose](assets/stack/mongoose.svg)
+![Prisma](assets/stack/prisma.svg)
+![Sequelize](assets/stack/sequelize.svg)
+![TypeORM](assets/stack/typeorm.svg)
+
+**Cloud & DevOps**<br>
+![AWS](assets/stack/amazonwebservices.svg)
+![Docker](assets/stack/docker.svg)
+![Kubernetes](assets/stack/kubernetes.svg)
+![Linux](assets/stack/linux.svg)
+![Git](assets/stack/git.svg)
+![GitHub](assets/stack/github.svg)
+![GitHub Actions](assets/stack/githubactions.svg)
+![Jenkins](assets/stack/jenkins.svg)
+![CI/CD](assets/stack/cicd.svg)
+![Automation](assets/stack/automation.svg)
+
+**Developer tools**<br>
+![Maven](assets/stack/apachemaven.svg)
+![IntelliJ IDEA](assets/stack/intellijidea.svg)
+![VS Code](assets/stack/visualstudiocode.svg)
+![Postman](assets/stack/postman.svg)
+![Jira](assets/stack/jira.svg)
+
+**Architecture & methods**<br>
+![REST APIs](assets/stack/rest.svg)
+![Microservices](assets/stack/microservices.svg)
+![MVC](assets/stack/mvc.svg)
+![CQRS](assets/stack/cqrs.svg)
+![Domain-driven design (DDD)](assets/stack/ddd.svg)
+![Design patterns](assets/stack/patterns.svg)
+![Event-driven design](assets/stack/events.svg)
+![Agile / Scrum](assets/stack/scrum.svg)
+
+**Data & AI**<br>
+![Microsoft BI](assets/stack/powerbi.svg)
+![Data mining](assets/stack/mining.svg)
+![Data visualization](assets/stack/charts.svg)
+![Machine learning](assets/stack/ml.svg)
+![Generative AI](assets/stack/genai.svg)
+![Computer vision](assets/stack/vision.svg)
+![AI agents](assets/stack/agents.svg)
 
 ## Projects
 
-| Project | What it does |
-| --- | --- |
-| ⌨️ [AJAZZ AK680 Linux](https://github.com/mashateayoub/ajazz-ak680-linux) | Tune Rapid Trigger, remap keys, and edit macros. Built on [hmkconf](https://github.com/peppapighs/hmkconf). <br><sub>Linux · WebHID</sub> |
-| 🧩 [Structure Lab](https://github.com/mashateayoub/structure-lab) | Explore data structures and design patterns with playable diagrams. <br><sub>React · TypeScript</sub> |
-| 🧰 [devctl](https://github.com/mashateayoub/devctl) | Inspect local resources and preview cleanup with dry-run defaults. <br><sub>Bash · Linux</sub> |
-| 🪐 [Portfolio](https://mashateayoub.com/) | My résumé, engineering projects, and activity. <br><sub>Next.js · TypeScript</sub> |
+| Project | What you can do |
+| :--- | :--- |
+| 🧩 [Structure Lab](https://github.com/mashateayoub/structure-lab) | Edit JavaScript and watch data structures change. |
+| ⌨️ [AJAZZ AK680](https://github.com/mashateayoub/ajazz-ak680-linux) | Tune Rapid Trigger on Linux. Based on [hmkconf](https://github.com/peppapighs/hmkconf). |
+| 🧰 [devctl](https://github.com/mashateayoub/devctl) | Check disk usage and preview a cleanup. |
+| 🌍 [Countries](https://github.com/mashateayoub/Countries) | Explore the REST Countries API with Angular. |
+| ⚛️ [React workshops](https://github.com/mashateayoub/kit-react-PAs) | Build with React and a mock API in six workshops. |
+| 🍃 [MongoDB workshops](https://github.com/mashateayoub/ateliers-mongoose-mongodb) | Practice Mongoose in seven guided workshops. |
+| 🪐 [Portfolio](https://mashateayoub.com/) | See my work and track daily AI usage by tool. |
 
 ## Contributions
 
 <a href="https://github.com/mashateayoub?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contribution-blocks-dark.svg"><img src="assets/contribution-blocks-light.svg" width="100%" alt="A snapshot of my public GitHub contributions. Each block represents a day. Taller blocks mean more activity."></picture></a>
 
-*Snapshot from GitHub’s public contribution calendar. Click the graph to see the current calendar.*
-
-- ⚛️ [React workshops](https://github.com/mashateayoub/kit-react-PAs) · Starter project and six hands-on workshops.
-- 🍃 [Mongoose and MongoDB workshops](https://github.com/mashateayoub/ateliers-mongoose-mongodb) · Starter code and seven backend workshops.
-
-## Tech stack
-
-| Area | Tools and practices |
-| --- | --- |
-| ☕ **Java & JVM** | Java 8, 11, and 17 · Java EE (JEE) · Spring · Spring Boot · Hibernate · JSF · Maven |
-| 🟢 **Node.js & Python** | Node.js · Express.js · NestJS · Bun · Python · Flask · FastAPI |
-| 🎛️ **Frontend** | JavaScript · TypeScript · HTML · CSS · React · Redux Toolkit · Next.js · Angular 16 · Tailwind CSS · Bootstrap · PrimeFaces · PrimeNG · shadcn/ui |
-| 🗃️ **Databases & data access** | Microsoft SQL Server (MSSQL) · MySQL · PostgreSQL · MongoDB · Mongoose · Prisma · Sequelize · TypeORM |
-| 🐧 **Cloud & delivery** | Git · GitHub · GitHub Actions · Jenkins · Docker · Kubernetes · AWS · Linux · Bash · CI/CD · Automation |
-| 🧭 **Architecture & methods** | REST APIs · Microservices · MVC · CQRS · Domain-driven design (DDD) · Design patterns · Event-driven design · Agile / Scrum |
-| 🧰 **Developer tools** | IntelliJ IDEA · VS Code · Postman · Jira |
-| 🤖 **Data, BI & AI** | Microsoft BI · Data mining and visualization · Machine learning · Generative AI · Computer vision · AI agents |
+[See the current calendar on GitHub](https://github.com/mashateayoub?tab=overview)
 
 ## Contact
 
