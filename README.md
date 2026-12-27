@@ -38,5 +38,5 @@ I'm a full-stack software engineer based in Casablanca, Morocco. I build web app
 
 ## Contact
 
-<a href="https://mashateayoub.com/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-link-dark.svg"><img src="assets/portfolio-link-light.svg" width="116" height="36" alt="Contact through my portfolio"></picture></a>
+<a href="[https://mashateayoub.com/#contact](https://mashateayoub.com/)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-link-dark.svg"><img src="assets/portfolio-link-light.svg" width="116" height="36" alt="Contact through my portfolio"></picture></a>
 <a href="https://www.linkedin.com/in/ayoubmashate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-link-dark.svg"><img src="assets/linkedin-link-light.svg" width="116" height="36" alt="Contact on LinkedIn"></picture></a>
