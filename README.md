@@ -3,11 +3,6 @@
   <img src="assets/profile-terminal.svg" width="100%" alt="ASCII portrait of Ayoub Mashate, Benimaru. Role Software engineer. Location Casablanca, Morocco. Teaching JavaScript &amp; MERN. Backend Java, Spring Boot, NestJS. Frontend React, Angular, TypeScript. Data PostgreSQL, MongoDB. Delivery Docker, AWS, GitHub Actions. Repos 59 public. Last year 1,511 contributions. All time 2,227 contributions. Web mashateayoub.com. LinkedIn in/ayoubmashate. GitHub snapshot 2026-12-28.">
 </picture>
 
-<p align="center">
-<a href="https://mashateayoub.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-link-dark.svg"><img src="assets/portfolio-link-light.svg" width="94" alt="Visit my portfolio"></picture></a>
-<a href="https://www.linkedin.com/in/ayoubmashate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-link-dark.svg"><img src="assets/linkedin-link-light.svg" width="94" alt="Contact on LinkedIn"></picture></a>
-<a href="https://mashateayoub.com/api/resume"><img src="assets/cv-button.svg" width="82" alt="Download my French CV"></a>
-</p>
 
 ## Skills & tech stack
 
@@ -99,3 +94,10 @@
 | ⌨️ [AJAZZ AK680](https://github.com/mashateayoub/ajazz-ak680-linux) | Tune Rapid Trigger on Linux. Based on [hmkconf](https://github.com/peppapighs/hmkconf). |
 | 🧰 [devctl](https://github.com/mashateayoub/devctl) | Check disk usage and preview a cleanup. |
 | 🪐 [Portfolio](https://mashateayoub.com/) | See my work and track daily AI usage by tool. |
+
+## Contact
+
+<p align="center">
+<a href="https://mashateayoub.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-link-dark.svg"><img src="assets/portfolio-link-light.svg" width="94" alt="Visit my portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/ayoubmashate/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-link-dark.svg"><img src="assets/linkedin-link-light.svg" width="94" alt="Contact on LinkedIn"></picture></a>
+</p>
