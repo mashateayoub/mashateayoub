@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/profile-terminal-phone.svg">
-  <img src="assets/profile-terminal.svg" width="100%" alt="ASCII portrait of Ayoub Mashate, Benimaru. Role Software engineer. Location Casablanca, Morocco. Teaching JavaScript &amp; MERN. Backend Java, Spring Boot, NestJS. Frontend React, Angular, TypeScript. Data PostgreSQL, MongoDB. Delivery Docker, AWS, GitHub Actions. Repos 59 public. Last year 1,527 contributions. All time 2,243 contributions. Web mashateayoub.com. LinkedIn in/ayoubmashate. GitHub snapshot 2026-12-30.">
+  <img src="assets/profile-terminal.svg" width="100%" alt="ASCII portrait of Ayoub Mashate, Benimaru. Role Software engineer. Location Casablanca, Morocco. Teaching JavaScript &amp; MERN. Backend Java, Spring Boot, NestJS. Frontend React, Angular, TypeScript. Data PostgreSQL, MongoDB. Delivery Docker, AWS, GitHub Actions. Repos 59 public. Last year 1,616 contributions. All time 2,334 contributions. Web mashateayoub.com. LinkedIn in/ayoubmashate. GitHub snapshot 2026-12-31.">
 </picture>
 
 ## Skills & tech stack
